@@ -321,9 +321,8 @@ To contribute:
 ## 📞 Contact
 
 For questions or suggestions about this project:
-- **Email:** talha@example.com
-- **GitHub:** [@yourusername](https://github.com/yourusername)
-- **LinkedIn:** [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
+- **Email:** talharehman421@gmail.com
+- **GitHub:** [Talharehman421](https://github.com/Talharehman421)
 
 ---
 
