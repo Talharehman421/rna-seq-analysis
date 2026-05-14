@@ -1,0 +1,9 @@
+data/raw/
+data/processed/brca_counts.csv
+*.tar.gz
+*.gz
+.Rhistory
+.RData
+__pycache__/
+.vscode/
+.idea/

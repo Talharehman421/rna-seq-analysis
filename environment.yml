@@ -1,0 +1,54 @@
+name: rnaseq
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  # Python
+  - python=3.10
+  - pip
+  
+  # Data processing
+  - pandas
+  - numpy
+  - scipy
+  - scikit-learn
+  
+  # Visualization
+  - matplotlib
+  - seaborn
+  
+  # Jupyter & notebooks
+  - jupyter
+  - notebook
+  - ipython
+  
+  # R and bioinformatics
+  - r-base=4.3
+  - r-essentials
+  - bioconductor-deseq2
+  - r-ggplot2
+  - r-pheatmap
+  - bioconductor-enhancedvolcano
+  
+  # Bioinformatics tools (optional, for FASTQ analysis)
+  - fastqc
+  - trimmomatic
+  - hisat2
+  - samtools
+  - subread
+  
+  # Miscellaneous
+  - git
+  - curl
+  - wget
+
+  # Pip packages
+  - pip:
+    - pandas
+    - numpy
+    - scipy
+    - matplotlib
+    - seaborn
+    - biopython
+    - pyyaml
